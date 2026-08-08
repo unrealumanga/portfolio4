@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hethusha Umanga Seneviratne — Experiential &amp; Spatial Designer</title>
+    <meta
+      name="description"
+      content="Experiential and spatial designer based in Dubai. Translating brand strategy into three-dimensional worlds — exhibition stands, sales centres, pavilions and corporate environments across the UAE & GCC."
+    />
+    <meta property="og:title" content="Hethusha Umanga Seneviratne — Experiential & Spatial Designer" />
+    <meta property="og:description" content="Spatial design portfolio — exhibitions, sales centres, pavilions and corporate environments." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#08090a" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏛️</text></svg>" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a href="#hero" class="brand-logo" id="logo-home">
+          <span class="brand-name">HETHUSHA UMANGA</span>
+          <span class="brand-tag">EXPERIENTIAL DESIGNER</span>
+        </a>
+
+        <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+          <a href="#work" class="nav-link">Work</a>
+          <a href="#studio" class="nav-link">Studio</a>
+          <a href="#capabilities" class="nav-link">Capabilities</a>
+          <a href="#sectors" class="nav-link">Sectors</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO SECTION -->
+      <section class="sheet hero-sheet" id="hero">
+        <div class="container hero-container">
+          <div class="hero-header-block">
+            <div class="sheet-tag">
+              <span class="tag-index">[ SHT.001 / INDEX ]</span>
+              <span class="tag-label">DUBAI, UAE — GCC</span>
+            </div>
+            <h1 class="hero-title" data-reveal>
+              CREATING SPACES THAT RESPOND TO PEOPLE
+            </h1>
+          </div>
+
+          <div class="hero-body-grid">
+            <div class="hero-intro" data-reveal>
+              <p class="hero-statement">
+                Two decades translating brand strategy into dynamic, three-dimensional worlds — exhibition stands, sales centres, pavilions and corporate environments across the UAE and the wider GCC.
+              </p>
+              <div class="hero-actions">
+                <a href="#work" class="btn btn-primary">EXPLORE WORK &darr;</a>
+                <a href="#contact" class="btn btn-secondary">GET IN TOUCH</a>
+              </div>
+            </div>
+
+            <div class="hero-stats-block" data-reveal>
+              <div class="stat-card">
+                <div class="stat-num" id="stat-projects-num">32</div>
+                <div class="stat-desc">Projects Delivered</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-num">20+</div>
+                <div class="stat-desc">Years Practicing</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-num" id="stat-sectors-num">8</div>
+                <div class="stat-desc">Sectors Covered</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-num">23</div>
+                <div class="stat-desc">Major Clients</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Fold Break Visual Preview (W08: prevents illusion of completeness) -->
+          <div class="fold-break-preview" data-reveal>
+            <div class="preview-label">
+              <span>FEATURED WORK PREVIEW</span>
+              <span class="scroll-prompt">SCROLL TO DISCOVER &darr;</span>
+            </div>
+            <a href="#work" class="preview-card-link" aria-label="View selected work">
+              <div class="preview-card-inner">
+                <img
+                  src="projects/Aldar-ALD-1955-RAK-Sales-Centre/00001_Nikki_beach.jpg"
+                  alt="ALD 1955 RAK Sales Centre preview"
+                  class="preview-img"
+                  width="1200"
+                  height="675"
+                  loading="eager"
+                />
+                <div class="preview-overlay">
+                  <span class="preview-client">ALDAR</span>
+                  <span class="preview-title">ALD 1955 RAK Sales Centre</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SELECTED WORK SECTION -->
+      <section class="sheet work-sheet" id="work">
+        <div class="container">
+          <div class="sheet-head">
+            <div class="sheet-tag">
+              <span class="tag-index">[ SHT.002 / SELECTED WORK ]</span>
+              <span class="tag-count" id="work-total-count">[ 32 PROJECTS ]</span>
+            </div>
+            <h2 class="section-heading">SELECTED WORK</h2>
+          </div>
+
+          <!-- Sector Filters -->
+          <div
+            class="filter-bar"
+            id="filter-bar"
+            role="tablist"
+            aria-label="Filter projects by sector"
+          >
+            <!-- Generated dynamically in JS -->
+          </div>
+
+          <!-- Projects Grid -->
+          <div class="work-grid" id="work-grid" aria-live="polite">
+            <!-- Project Cards rendered in JS -->
+          </div>
+
+          <p class="work-empty-msg" id="work-empty-msg" hidden>
+            No projects found matching the selected sector.
+          </p>
+        </div>
+      </section>
+
+      <!-- STUDIO & PROCESS SECTION -->
+      <section class="sheet studio-sheet" id="studio">
+        <div class="container">
+          <div class="sheet-head">
+            <div class="sheet-tag">
+              <span class="tag-index">[ SHT.003 / STUDIO &amp; PROCESS ]</span>
+              <span class="tag-label">DESIGN METHODOLOGY</span>
+            </div>
+            <h2 class="section-heading">STUDIO &amp; PROCESS</h2>
+          </div>
+
+          <div class="studio-content-grid">
+            <div class="studio-lead-text">
+              <p class="lead-paragraph">
+                <strong>Hethusha Umanga Seneviratne</strong> is an experiential designer based in Dubai, working at the intersection of brand strategy and spatial storytelling — shaping how people move through, and feel inside, a built environment.
+              </p>
+              <p class="body-paragraph">
+                With two decades of industry leadership across the Middle East, every project begins with a clear spatial narrative, translated into rigorous architectural forms, photorealistic visualizations, and meticulously executed spatial installations.
+              </p>
+            </div>
+
+            <div class="process-list">
+              <div class="process-card">
+                <div class="process-num">01 /</div>
+                <h3 class="process-title">CONCEPT &amp; NARRATIVE</h3>
+                <p class="process-desc">
+                  Brand strategy is translated into a spatial story — zoning, sequence and moments of arrival that give a brand a place to live in three dimensions.
+                </p>
+              </div>
+
+              <div class="process-card">
+                <div class="process-num">02 /</div>
+                <h3 class="process-title">DESIGN &amp; COORDINATION</h3>
+                <p class="process-desc">
+                  Concepts are resolved into buildable drawings and photoreal visuals, coordinated across architects, fabricators and contractors ahead of build.
+                </p>
+              </div>
+
+              <div class="process-card">
+                <div class="process-num">03 /</div>
+                <h3 class="process-title">BUILD &amp; HANDOVER</h3>
+                <p class="process-desc">
+                  On-site through fit-out and installation, resolving details in real-time until the space is show-ready and handed over to perfection.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CAPABILITIES SECTION -->
+      <section class="sheet capabilities-sheet" id="capabilities">
+        <div class="container">
+          <div class="sheet-head">
+            <div class="sheet-tag">
+              <span class="tag-index">[ SHT.004 / SCOPE OF WORK ]</span>
+              <span class="tag-label">CAPABILITIES</span>
+            </div>
+            <h2 class="section-heading">SCOPE OF WORK</h2>
+          </div>
+
+          <div class="capability-grid">
+            <div class="capability-card">
+              <div class="card-index">N&deg;01</div>
+              <h3 class="card-title">Exhibition Stands &amp; Pavilions</h3>
+              <p class="card-text">
+                National and corporate pavilions, GITEX-scale stands, mobile pavilions, and multi-brand exhibition spaces.
+              </p>
+            </div>
+
+            <div class="capability-card">
+              <div class="card-index">N&deg;02</div>
+              <h3 class="card-title">Sales &amp; Experience Centres</h3>
+              <p class="card-text">
+                Luxury real estate sales galleries, interactive pop-ups, and brand experience centres designed to convert.
+              </p>
+            </div>
+
+            <div class="capability-card">
+              <div class="card-index">N&deg;03</div>
+              <h3 class="card-title">Corporate Workplace &amp; HQ</h3>
+              <p class="card-text">
+                Executive headquarters, boardrooms, innovation hubs, and workplace environments carrying brand identity into daily use.
+              </p>
+            </div>
+
+            <div class="capability-card">
+              <div class="card-index">N&deg;04</div>
+              <h3 class="card-title">3D Visualization &amp; VR</h3>
+              <p class="card-text">
+                Photoreal renders, lighting simulation, and walkthroughs used to sell-in concepts before a single wall goes up.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTORS SECTION -->
+      <section class="sheet sectors-sheet" id="sectors">
+        <div class="container">
+          <div class="sheet-head">
+            <div class="sheet-tag">
+              <span class="tag-index">[ SHT.005 / SECTORS ]</span>
+              <span class="tag-label">INDUSTRY DOMAINS</span>
+            </div>
+            <h2 class="section-heading">SECTORS SERVED</h2>
+          </div>
+
+          <div class="sectors-layout">
+            <div class="sectors-list-wrapper" id="sectors-list-wrapper">
+              <!-- Rendered in JS -->
+            </div>
+
+            <div class="sectors-summary-card">
+              <h3 class="summary-title">GCC PRESENCE</h3>
+              <p class="summary-text">
+                Delivering high-stakes spatial experiences across key regional markets with primary focus on the UAE, Kingdom of Saudi Arabia, and Qatar.
+              </p>
+              <div class="markets-badge-list">
+                <span class="market-pill">DUBAI</span>
+                <span class="market-pill">ABU DHABI</span>
+                <span class="market-pill">RIYADH</span>
+                <span class="market-pill">JEDDAH</span>
+                <span class="market-pill">NEOM</span>
+                <span class="market-pill">RAS AL KHAIMAH</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section class="sheet contact-sheet" id="contact">
+        <div class="container">
+          <div class="sheet-head">
+            <div class="sheet-tag">
+              <span class="tag-index">[ SHT.006 / CONTACT ]</span>
+              <span class="tag-label">INQUIRIES</span>
+            </div>
+            <h2 class="section-heading">CONTACT</h2>
+          </div>
+
+          <div class="contact-box">
+            <h3 class="contact-cta-title">
+              LET'S BUILD THE NEXT SPACE.
+            </h3>
+
+            <div class="contact-details-grid">
+              <div class="contact-item">
+                <span class="contact-label">EMAIL INQUIRIES</span>
+                <a href="mailto:hethusha@gmail.com" class="contact-value-link">hethusha@gmail.com</a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">DIRECT PHONE</span>
+                <a href="tel:+971552442540" class="contact-value-link">+971 55 244 2540</a>
+                <a href="tel:+971505126217" class="contact-value-link">+971 50 512 6217</a>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">LOCATION</span>
+                <span class="contact-value-text">Dubai, United Arab Emirates</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-container">
+        <div class="footer-left">
+          <span>&copy; 2026 Hethusha Umanga Seneviratne — Experiential Designer</span>
+        </div>
+        <div class="footer-right">
+          <button id="back-to-top-btn" class="back-to-top-btn" aria-label="Back to top">
+            BACK TO TOP &uarr;
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- PROJECT DETAIL MODAL / DRAWER -->
+    <div
+      id="project-modal"
+      class="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-project-title"
+      hidden
+    >
+      <div class="modal-topbar">
+        <div class="container modal-topbar-inner">
+          <button class="modal-back-btn" id="modal-back-btn" aria-label="Back to all projects">
+            &larr; ALL PROJECTS
+          </button>
+          <div class="modal-pager">
+            <span class="modal-pager-index" id="modal-pager-index">PROJECT 01 / 32</span>
+            <button class="pager-nav-btn" id="modal-prev-btn" aria-label="Previous project">&larr;</button>
+            <button class="pager-nav-btn" id="modal-next-btn" aria-label="Next project">&rarr;</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-scroll-area">
+        <div class="container modal-content-container">
+          <div class="modal-project-header">
+            <div class="modal-project-meta">
+              <span class="meta-badge" id="modal-client-badge">CLIENT</span>
+              <span class="meta-badge" id="modal-sector-badge">SECTOR</span>
+              <span class="meta-year" id="modal-year">2026</span>
+            </div>
+            <h1 class="modal-project-title" id="modal-project-title">Project Title</h1>
+            <p class="modal-project-desc" id="modal-project-desc">
+              Case study text...
+            </p>
+          </div>
+
+          <div class="modal-gallery-head">
+            <span class="gallery-head-tag">[ PROJECT GALLERY ]</span>
+            <span class="gallery-head-hint">CLICK ANY IMAGE TO ENLARGE</span>
+          </div>
+
+          <div class="modal-gallery-grid" id="modal-gallery-grid">
+            <!-- Gallery images rendered dynamically in JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIGHTBOX OVERLAY -->
+    <div
+      id="lightbox"
+      class="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Image viewer"
+      hidden
+    >
+      <div class="lightbox-topbar">
+        <span class="lightbox-counter" id="lightbox-counter">IMAGE 01 / 12</span>
+        <button class="lightbox-close-btn" id="lightbox-close-btn" aria-label="Close image viewer">&times;</button>
+      </div>
+
+      <div class="lightbox-stage">
+        <button class="lightbox-nav-btn lightbox-prev" id="lightbox-prev-btn" aria-label="Previous image">&larr;</button>
+        <div class="lightbox-img-wrapper">
+          <img src="" alt="" id="lightbox-img" class="lightbox-img" />
+        </div>
+        <button class="lightbox-nav-btn lightbox-next" id="lightbox-next-btn" aria-label="Next image">&rarr;</button>
+      </div>
+    </div>
+
+    <!-- JS SCRIPTS -->
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
